@@ -13,14 +13,15 @@ export const Hero = () => {
         </Reveal>
         <Reveal>
           <h2 className={styles.subTitle}>
-            I&apos;m a <span>Frontend Developer</span>
+            I&apos;m a <span>Senior Software Engineer</span>
           </h2>
         </Reveal>
         <Reveal>
           <p className={styles.aboutCopy}>
-            I have dedicated the past few years honing my skills in creating
-            inviting digital experiences through elegant code and innovative
-            designs.
+            I build production web and mobile products end to end, from the
+            first conversation with a stakeholder through to the thing running
+            in production. Lately that has meant AI agent systems that run
+            engineering workflows on their own.
           </p>
         </Reveal>
         <Reveal>

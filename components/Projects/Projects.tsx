@@ -52,7 +52,7 @@ const projects = [
   {
     title: "Affixdot Web",
     imgSrc: "/images/affixdot-web.png",
-    projectLink: "https://www.affixdot.com",
+    projectLink: "https://affixdot.com",
     tech: [
       "React Native Web",
       "Typescript",
