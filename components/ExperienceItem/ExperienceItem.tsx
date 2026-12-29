@@ -1,11 +1,17 @@
 import { Reveal } from "@/utils/Reveal";
 import styles from "./ExperienceItem.module.scss";
 
+export interface Bullet {
+  label?: string;
+  text: string;
+}
+
 interface Props {
   title: string;
   position: string;
   time: string;
-  description: string[];
+  blurb?: string;
+  description: Bullet[];
   tech: string[];
 }
 
@@ -13,6 +19,7 @@ export const ExperienceItem = ({
   title,
   position,
   time,
+  blurb,
   description,
   tech,
 }: Props) => {
@@ -32,11 +39,18 @@ export const ExperienceItem = ({
           <span className={styles.position}>{position}</span>
         </Reveal>
       </div>
+
+      {blurb && (
+        <Reveal width="100%">
+          <p className={styles.blurb}>{blurb}</p>
+        </Reveal>
+      )}
+
       <Reveal>
         <div>
-          {description.map((item: string) => (
+          {description.map((item) => (
             <div
-              key={item}
+              key={item.text}
               style={{
                 display: "flex",
                 alignItems: "center",
@@ -44,7 +58,12 @@ export const ExperienceItem = ({
               }}
             >
               <div className={styles.bullet} />
-              <p className={styles.description}>{item}</p>
+              <p className={styles.description}>
+                {item.label && (
+                  <span className={styles.label}>{item.label}: </span>
+                )}
+                {item.text}
+              </p>
             </div>
           ))}
         </div>

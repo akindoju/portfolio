@@ -40,3 +40,17 @@
   flex-wrap: wrap;
   gap: 1.2rem;
 }
+
+.blurb {
+  font-weight: 200;
+  opacity: 0.72;
+  max-width: 85ch;
+  margin-bottom: 2.4rem;
+  border-left: 2px solid var(--brand);
+  padding-left: 1.6rem;
+}
+
+.label {
+  font-weight: 600;
+  color: var(--text);
+}

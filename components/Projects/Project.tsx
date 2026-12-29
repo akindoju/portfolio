@@ -10,7 +10,7 @@ import Image from "next/image";
 interface Props {
   modalContent: JSX.Element;
   description: string;
-  projectLink: string;
+  projectLink?: string;
   imgSrc: string;
   tech: string[];
   title: string;
@@ -78,9 +78,11 @@ export const Project = ({
               <h4>{title}</h4>
               <div className={styles.projectTitleLine} />
 
-              <Link href={projectLink} target="_blank" rel="nofollow">
-                <AiOutlineLink size="2.8rem" />
-              </Link>
+              {projectLink && (
+                <Link href={projectLink} target="_blank" rel="nofollow">
+                  <AiOutlineLink size="2.8rem" />
+                </Link>
+              )}
             </div>
           </Reveal>
           <Reveal>

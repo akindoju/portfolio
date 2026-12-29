@@ -12,7 +12,7 @@ interface Props {
   setIsOpen: Function;
   title: string;
   imgSrc: string;
-  projectLink: string;
+  projectLink?: string;
   tech: string[];
   modalContent: JSX.Element;
 }
@@ -60,15 +60,17 @@ export const ProjectModal = ({
         <div className={styles.modalContent}>
           <h4>{title}</h4>
 
-          <Link
-            className={styles.links}
-            target="_blank"
-            rel="nofollow"
-            href={projectLink}
-          >
-            <AiOutlineLink size="2.5rem" style={{ marginRight: "0.4rem" }} />{" "}
-            Live Project
-          </Link>
+          {projectLink && (
+            <Link
+              className={styles.links}
+              target="_blank"
+              rel="nofollow"
+              href={projectLink}
+            >
+              <AiOutlineLink size="2.5rem" style={{ marginRight: "0.4rem" }} />{" "}
+              Live Project
+            </Link>
+          )}
 
           <div className={styles.suppliedContent}>{modalContent}</div>
 
