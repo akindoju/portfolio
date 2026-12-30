@@ -100,12 +100,12 @@ export const Menu: FC<{
           <a href="#about">About</a>
         </TextReveal>
 
-        <TextReveal link="experience">
-          <a href="#experience">Experience</a>
-        </TextReveal>
-
         <TextReveal link="projects">
           <a href="#projects">Projects</a>
+        </TextReveal>
+
+        <TextReveal link="experience">
+          <a href="#experience">Experience</a>
         </TextReveal>
 
         <TextReveal link="contact">

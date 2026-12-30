@@ -34,8 +34,8 @@ export const Homepage = () => {
       )}
       <Hero />
       <About />
-      <Experience />
       <Projects />
+      <Experience />
       <Contact />
       <div
         style={{
